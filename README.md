@@ -98,8 +98,8 @@ I build modern, responsive web applications with **React**, focusing on reusable
 
 <p>
   <a href="https://github.com/FardinEbrahimian"><img src="https://img.shields.io/badge/GitHub-FardinEbrahimian-7C5CFF?style=flat-square&logo=github&logoColor=white&labelColor=0F172A" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/fardinebrahimian/"><img src="https://img.shields.io/badge/LinkedIn-FardinEbrahimian-7C5CFF?style=flat-square&labelColor=0F172A" alt="LinkedIn"></a>
-  <a href="https://www.instagram.com/webfardin"><img src="https://img.shields.io/badge/Instagram-Fardin_Ebrahimian-7C5CFF?style=flat-square&logo=instagram&logoColor=white&labelColor=0F172A" alt="Instagram"></a>
+  <a href="https://www.linkedin.com/in/fardinebrahimian/"><img src="https://img.shields.io/badge/LinkedIn-fardinebrahimian-7C5CFF?style=flat-square&labelColor=0F172A" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/webfardin"><img src="https://img.shields.io/badge/Instagram-webfardin-7C5CFF?style=flat-square&logo=instagram&logoColor=white&labelColor=0F172A" alt="Instagram"></a>
   <a href="mailto:fardinebrahimian13@gmail.com"><img src="https://img.shields.io/badge/Email-fardinebrahimian13%40gmail.com-2DD4BF?style=flat-square&labelColor=0F172A" alt="Email"></a>
 </p>
 
